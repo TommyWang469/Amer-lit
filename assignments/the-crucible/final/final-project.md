@@ -8,7 +8,7 @@ Three students will write and perform an original missing scene from Arthur Mill
 
 **The final script needs** exactly three speaking characters, about ten lines of dialogue per character, stage directions, and an author’s note. For planning, count one speaking turn as one line, for roughly thirty turns total. Give each actor a choice that affects the scene. The stage directions should tell the actors what the audience can see or hear. Use the author’s note to explain where the scene fits, what the group invented, and which details in Miller support the interpretation.
 
-**Current stage.** Tommy asked for brainstorming only. His first choice to explore was Hale, Hathorne, and Danforth. The group has not selected a scene. The six pitches below are possibilities for the group to develop in its own words. The meetings, props, and sample dialogue proposed below are inventions except where an event is explicitly attributed to Miller. The assignment requirements above come from Tommy’s account of the teacher’s directions.
+**Current stage.** Tommy asked for brainstorming only. His first choice to explore was Hale, Hathorne, and Danforth. The group has not selected a scene. The eleven pitches below are possibilities for the group to develop in its own words. The meetings, props, and sample dialogue proposed below are inventions except where an event is explicitly attributed to Miller. The assignment requirements above come from Tommy’s account of the teacher’s directions.
 
 ## Tommy’s idea · Who will answer the child?
 
@@ -62,3 +62,45 @@ Three students will write and perform an original missing scene from Arthur Mill
 
 **What the audience learns.** Sarah gets to want something as ordinary as a drink and to resent being made to ask twice. Mary is already looking to someone in authority to tell her what an encounter meant. Elizabeth is quicker to recognize hunger, but she has the luxury of deciding when to open the door. In Act Two, the audience would remember that empty cup when Mary describes the same doorstep as evidence of witchcraft. [Act Two](../sources/the_crucible_full_text.md#act-two)
 
+
+## Five more scene ideas, round two
+
+### 6. The walk home from the forest
+
+**Reverend Parris, Abigail Williams, and Tituba.** The night before Act One, just after Parris leaps out of the bush. Betty has fainted and someone has to carry her home. Miller gives us only the next morning, when Parris is already demanding the truth. This is the first version of the story, told while it is still being made.
+
+**What they might say and do.** Parris carries Betty and keeps asking one question: who else saw you? Abigail answers that question instead of the one he should be asking. Tituba carries the kettle that Parris will later mention to Hale, and Abigail will call soup. Give Parris the choice: he tells Tituba to empty the kettle in the grass before they reach the road, destroying the one thing that could answer him. Tituba starts to say she only did what Goody Putnam asked. Parris cuts her off before she can finish the name. Abigail tries “It were sport” for the first time and watches his face to see whether it works. End at the door with Parris saying no one will speak until he has prayed on it, and Abigail realizing that silence is a story she can shape.
+
+**What the audience learns.** Parris fears his enemies before he fears for his daughter, the same order he shows in Act One. Abigail learns that an adult’s fear is something she can use. Tituba is the only one trying to tell what actually happened, and the one least likely to be believed. [Act One](../sources/the_crucible_full_text.md#act-one)
+
+### 7. The night Mary Warren came back
+
+**Mary Warren, Abigail Williams, and Mercy Lewis.** Act Three ends with Mary running to Abigail, sobbing, “Abby, Abby, I’ll never hurt you more!” Miller tells us Abigail draws her in, then the act ends. Follow the three girls to wherever they sleep that night.
+
+**What they might say and do.** Mary asks to sleep near Abigail. She cannot go back to the Proctor house now. Mercy wants Mary to practice exactly what the yellow bird looked like, in case the judges ask again. Abigail stops her. “She needs no practice. She saw it.” The actor playing Mary decides whether Mary now believes in the bird. Mary’s hardest line is a question only she would dare to ask: “Did you see it, Abby?” Abigail answers by asking whether Mary would rather hang. End with Abigail giving Mary her own blanket, the same gesture as forgiveness and as ownership.
+
+**What the audience learns.** Mary goes back to the lie for a place to sleep safely more than out of belief. Abigail’s mercy and her threat arrive together. Mercy watches Abigail forgive a betrayal and learns what loyalty to her is worth. In Act Four it is Mercy, not Mary, who disappears with Abigail. [Act Three](../sources/the_crucible_full_text.md#act-three) · [Act Four](../sources/the_crucible_full_text.md#act-four)
+
+### 8. The woman who already confessed
+
+**Reverend Hale, Rebecca Nurse, and Tituba.** In Act Four Parris reports that Hale has come back to sit with Rebecca and the other condemned women, pleading with them to confess and save their lives. Miller never stages those visits. Tituba is in the same jail, alive, because she confessed in Act One, under Hale’s own questioning. Rebecca left Parris’s house before that confession happened.
+
+**What they might say and do.** Hale brings Tituba into Rebecca’s cell as his proof: here is a woman who confessed and was not hanged. Rebecca asks Tituba directly whether the Devil truly came to her. Tituba has to choose with Hale standing there. She can repeat what she said in Act One, or tell Rebecca what it felt like to be asked the same question until she gave the answer the men wanted. Hale’s choice comes next. He can stop Tituba, or let her finish and hear what his questions did. Rebecca never argues. She asks Hale whether he has eaten today. End with Hale leaving the confession paper on the bench, unsigned, and Tituba being the one who picks it up.
+
+**What the audience learns.** By Act Four Hale’s line “I come to do the Devil’s work” already has a history. He has used Tituba as an example before, and this scene shows what that costs him. Rebecca’s faith needs no argument. Tituba is the only person in the play who knows from inside what a confession is, and nobody has ever asked her. [Act One](../sources/the_crucible_full_text.md#act-one) · [Act Four](../sources/the_crucible_full_text.md#act-four)
+
+### 9. “A fair gift of land”
+
+**Thomas Putnam, Ann Putnam, and Ruth Putnam.** In Act Three Giles accuses Putnam of saying, on the day Ruth cried out on George Jacobs, that she had given him a fair gift of land. Putnam calls it a lie, Giles refuses to name his witness, and Giles is arrested. Ruth never appears on Miller’s stage. Set the scene in the Putnam kitchen that evening, with the door open.
+
+**What they might say and do.** Ruth comes home tired and hungry from court. Ann wants to hear everything Ruth saw, because Ruth’s visions are her last link to the seven babies she buried. Thomas wants to talk about Jacobs’s property line. Ruth asks whether Goodman Jacobs is truly a witch, since she has only ever seen him as an old man. Ann answers for her. The actor playing Thomas makes the scene’s key choice: whether to say the line about the land out loud, and whether he means it as a joke. A stage direction puts a neighbor’s shadow passing the open door just as he says it. End with Ruth asking whether she has to go back tomorrow.
+
+**What the audience learns.** Greed and grief can produce the same accusation for different reasons. Ruth is a child trying to please two parents who want different things from her. The scene never settles whether Giles’s honest man heard a confession or a careless boast, which keeps Putnam as guilty as Miller leaves him. [Act One](../sources/the_crucible_full_text.md#act-one) · [Act Three](../sources/the_crucible_full_text.md#act-three)
+
+### 10. Before the stones
+
+**Giles Corey, Martha Corey, and Marshal Herrick.** In Act Four Elizabeth tells Proctor that Giles would not answer aye or nay, so that his sons would keep his farm, and that under the stones he said only “More weight.” In Act Three Giles says he mentioned his wife’s name once and will burn in hell long enough for that. Martha speaks in the play only through a wall. Imagine Herrick letting husband and wife meet for a few minutes before the pressing.
+
+**What they might say and do.** Giles has come to apologize for the book. Martha, accused partly because he wondered aloud about her reading, decides whether to forgive him, and the scene turns on that choice. Giles explains his plan to stand mute the way he explains everything, as a lawsuit he means to win. Martha asks whether he understands what pressing is. Herrick decides how long to give them. A stage direction lets the audience hear stones being unloaded from a cart outside. End with Giles asking Herrick how many stones they have. Herrick doesn’t know. “Then they’ll need more.”
+
+**What the audience learns.** Giles’s stubbornness, comic for three acts, becomes the most effective resistance anyone manages in the play. Martha gets the voice Miller kept behind a wall. Herrick, who drinks in Act Four and says he cannot refuse his orders, has one small kindness of his own to give. [Act Three](../sources/the_crucible_full_text.md#act-three) · [Act Four](../sources/the_crucible_full_text.md#act-four)
